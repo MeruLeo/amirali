@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@config "../tailwind.config.js";
+
+@plugin "tailwindcss-animate";
+@import "tw-animate-css";
+
+/*@import "./glass.css";*/
