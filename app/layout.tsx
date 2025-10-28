@@ -8,6 +8,8 @@ import { Providers } from "./providers";
 import { siteConfig } from "@/config/site";
 import { sfBold, sfLight, sfMed } from "@/config/fonts";
 import { Navbar } from "@/components/navbar";
+import LightRays from "@/components/LightRays";
+import { Spotlight } from "@/components/ui/spotlight-new";
 
 export const metadata: Metadata = {
   title: {
@@ -40,13 +42,14 @@ export default function RootLayout({
           sfLight.variable,
           sfMed.variable,
           sfBold.variable,
-          "relative z-0 min-h-screen font-sf-med text-foreground bg-background antialiased",
+          "relative z-0 min-h-screen font-sf-med text-foreground bg-background antialiased"
         )}
       >
         <Providers themeProps={{ attribute: "class", defaultTheme: "dark" }}>
           <div className="relative flex flex-col h-screen">
             <Navbar />
-            <main className="container mx-auto max-w-7xl px-6 pt-8 flex-grow">
+            <main className="container mx-auto max-w-7xl px-6 pt-20 flex-grow">
+              <Spotlight />
               {children}
             </main>
             <footer className="w-full flex items-center justify-center py-3">

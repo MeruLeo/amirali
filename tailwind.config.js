@@ -24,6 +24,7 @@ const config = {
           colors: {
             background: "#F9FAFB",
             foreground: "#111827",
+            thired: "#161616",
             primary: {
               DEFAULT: "#10B981",
               foreground: "#FFFFFF",
@@ -43,6 +44,7 @@ const config = {
           colors: {
             background: "#121212",
             foreground: "#F9FAFB",
+            thired: "#161616",
             primary: {
               DEFAULT: "#10B981",
               foreground: "#121212",

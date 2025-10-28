@@ -5,4 +5,9 @@
 @plugin "tailwindcss-animate";
 @import "tw-animate-css";
 
+html,
+body {
+  overflow-x: hidden;
+}
+
 /*@import "./glass.css";*/
